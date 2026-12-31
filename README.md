@@ -1,5 +1,3 @@
-## Hi there 👋
-
 <!--
 **tmakatos/tmakatos** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -14,3 +12,8 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+I am a software engineer with over 15 years of experience specialising in storage systems, virtualisation, and low-level systems programming.
+I am particularly interested in implementing and optimising virtual disk I/O, from Linux kernel block-layer development to userspace device emulation.
+I co-developed SPDK's virtual NVMe (vNVMe) implementation and co-created the vfio-user protocol and libvfio-user library.
+I work primarily in C, with intermediate Rust skills and Python experience, and have broader expertise in Linux performance analysis and open-source storage protocols.
